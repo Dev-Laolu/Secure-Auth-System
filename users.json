@@ -1,0 +1,27 @@
+[
+  {
+    "full_name": "Stephen David",
+    "username": "rccgpop2013@",
+    "email": "yinkaoladosu@gmail.com",
+    "password_hash": "2facd71d238cedc187e5916a9b0a8b8bf47645f44c32f826a8a296d4c6dc8176",
+    "password_salt": "aa95f856c4524403c2e99bd4a9e5fcd8",
+    "created_at": "2026-03-24T09:02:36.219856+00:00",
+    "login_timestamps": [
+      "2026-03-24T09:24:32.523549+00:00"
+    ],
+    "reset_enabled_until": ""
+  },
+  {
+    "full_name": "Boluwatife",
+    "username": "Theroyalvicikie",
+    "email": "olayinkahopewell@gmail.com",
+    "password_hash": "9b943b3c7fc0c9ab1001a9b1203522312792b20bc60fe1866faf515a1932a69e",
+    "password_salt": "9c2bf093610d0c9e3f4e84eeef6a6272",
+    "created_at": "2026-03-24T09:12:55.921975+00:00",
+    "login_timestamps": [
+      "2026-03-24T09:41:58.847574+00:00",
+      "2026-03-24T09:13:34.982986+00:00"
+    ],
+    "reset_enabled_until": ""
+  }
+]
